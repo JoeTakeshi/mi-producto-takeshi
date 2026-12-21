@@ -1,0 +1,25 @@
+user_id,email,fecha_exposicion,rol,cuenta_id,tamano_cuenta,pais,plataforma,plan,nivel,rol_en_feature
+P-2623,wilmer.ccopa@example.com,2027-01-11,técnico de campo,EQ-07,6,Perú,android,piloto,1,participa
+P-3564,julio.arteaga@example.com,2027-01-11,asistente de operaciones,EQ-07,6,Perú,ios,piloto,1,participa
+P-4557,rosa.quintanilla@example.com,2027-01-11,jefa de operaciones,EQ-07,6,Perú,web,piloto,1,inicia
+P-5230,karina.solorzano@example.com,2027-01-11,programadora de mantenimiento,EQ-07,6,Perú,web,piloto,1,participa
+P-5322,edith.huarcaya@example.com,2027-01-11,supervisora de cuadrilla,EQ-07,6,Perú,web,piloto,1,participa
+P-6788,renzo.pacora@serviandina.example,2027-01-11,coordinador,EQ-12,6,Perú,ios,piloto,1,participa
+P-7386,lucia.barrenechea@serviandina.example,2027-01-11,analista,EQ-07,6,Perú,web,piloto,1,participa
+P-7690,andrea.villacorta@serviandina.example,2027-01-11,analista,EQ-12,6,Perú,android,piloto,1,participa
+P-2227,oscar.lizarbe@example.com,2027-01-12,agente de seguridad,EQ-12,6,Perú,android,piloto,1,participa
+P-3138,percy.anccasi@example.com,2027-01-12,coordinador de sede,EQ-12,6,Perú,web,piloto,1,participa
+P-3676,yesenia.marcelo@example.com,2027-01-12,agente de seguridad,EQ-12,6,Perú,android,piloto,1,participa
+P-3967,sergio.landauro@serviandina.example,2027-01-12,asistente,EQ-19,8,Perú,web,piloto,1,participa
+P-4079,marleni.tapullima@example.com,2027-01-12,agente de seguridad,EQ-12,6,Perú,ios,piloto,1,participa
+P-7655,fiorella.casas@example.com,2027-01-12,operadora de monitoreo,EQ-12,6,Perú,web,piloto,1,participa
+P-9440,hector.valdivieso@example.com,2027-01-12,jefe de seguridad patrimonial,EQ-12,6,Perú,web,piloto,1,inicia
+P-7671,nestor.pumacahua@example.com,2027-01-13,técnico de campo,EQ-07,6,Perú,android,piloto,1,participa
+P-1041,diana.revilla@example.com,2027-01-14,planificadora de rutas,EQ-19,8,Perú,web,piloto,1,participa
+P-1159,martin.ormeno@example.com,2027-01-14,asistente de distribución,EQ-19,8,Perú,android,piloto,1,participa
+P-2548,nelida.quispe@example.com,2027-01-14,encargada de almacén,EQ-19,8,Perú,android,piloto,1,participa
+P-2983,cesar.monteagudo@example.com,2027-01-14,jefe de distribución,EQ-19,8,Perú,ios,piloto,1,inicia
+P-4495,abel.tuesta@example.com,2027-01-14,conductor de reparto,EQ-19,8,Perú,android,piloto,1,participa
+P-8287,elmer.sinarahua@example.com,2027-01-14,conductor de reparto,EQ-19,8,Perú,android,piloto,1,participa
+P-3033,gladys.inocente@example.com,2027-01-15,auxiliar de almacén,EQ-19,8,Perú,android,piloto,1,participa
+P-4646,rolando.chavarry@example.com,2027-01-15,encargado de almacén,EQ-19,8,Perú,ios,piloto,1,participa

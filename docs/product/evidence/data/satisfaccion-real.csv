@@ -1,0 +1,28 @@
+user_id,timestamp_mostrada,momento,respondida,puntaje,comentario
+P-7690,2027-01-21T15:28:02Z,primer_envio,no,,
+P-2548,2027-01-21T15:28:44Z,primer_envio,no,,
+P-7655,2027-01-21T15:28:48Z,primer_envio,no,,
+P-3967,2027-01-21T15:30:45Z,primer_envio,no,,
+P-7386,2027-01-21T15:31:18Z,primer_envio,no,,
+P-7671,2027-01-21T15:31:55Z,primer_envio,no,,
+P-1041,2027-01-21T15:35:14Z,primer_envio,no,,
+P-2623,2027-01-21T15:35:33Z,primer_envio,no,,
+P-5230,2027-01-21T15:37:57Z,primer_envio,sí,5,"me sirvio para acordarme de julio y agosto, ya ni me acordaba de eso"
+P-4079,2027-01-21T15:38:01Z,primer_envio,no,,
+P-6788,2027-01-21T15:38:21Z,primer_envio,sí,5,
+P-8287,2027-01-21T15:40:04Z,primer_envio,sí,1,"en el cel la tabla se mueve toda, solo pude poner 2 cosas. tengo mas fotos pero sin fecha"
+P-4495,2027-01-21T15:40:11Z,primer_envio,no,,
+P-5322,2027-01-21T15:40:17Z,primer_envio,sí,5,
+P-3564,2027-01-21T15:40:58Z,primer_envio,no,,
+P-2548,2027-01-22T15:28:34Z,segundo_envio,no,,
+P-3564,2027-01-22T15:29:12Z,segundo_envio,no,,
+P-7690,2027-01-22T15:32:12Z,segundo_envio,no,,
+P-7655,2027-01-22T15:33:49Z,segundo_envio,no,,
+P-2623,2027-01-22T15:34:49Z,segundo_envio,no,,
+P-3967,2027-01-22T15:35:20Z,segundo_envio,no,,
+P-1041,2027-01-22T15:35:22Z,segundo_envio,no,,
+P-4079,2027-01-22T15:36:01Z,segundo_envio,no,,
+P-4495,2027-01-22T15:37:31Z,segundo_envio,no,,
+P-7671,2027-01-22T15:37:58Z,segundo_envio,sí,2,"la mande y no se si la leyo, igual la nota ya estaba puesta asi q no veo para que"
+P-7386,2027-01-22T15:40:06Z,segundo_envio,no,,
+P-3138,2027-01-22T15:40:45Z,segundo_envio,no,,
